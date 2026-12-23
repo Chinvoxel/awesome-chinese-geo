@@ -1,0 +1,27 @@
+{
+  "name": "awesome-chinese-geo",
+  "version": "1.0.0",
+  "description": "Curated Generative Engine Optimization (GEO) resources, Chinese AI search protocols, open rubric, benchmarks, and zero-dependency readiness checker CLI.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "geo-ready": "./scripts/check-geo-ready.mjs"
+  },
+  "scripts": {
+    "check": "node scripts/check-geo-ready.mjs"
+  },
+  "keywords": [
+    "geo",
+    "generative-engine-optimization",
+    "ai-search",
+    "deepseek",
+    "doubao",
+    "qwen",
+    "llms-txt",
+    "seo",
+    "awesome-list"
+  ]
+}

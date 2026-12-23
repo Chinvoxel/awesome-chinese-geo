@@ -1,0 +1,108 @@
+{
+  "dataset": "2026-q1-china-brands-ai-visibility",
+  "version": "1.0.0",
+  "methodology": {
+    "protocol": "100% Official Web-Search APIs (Zero Scraping)",
+    "engines": ["volcengine-doubao", "deepseek-online", "alibaba-qwen"],
+    "rubric": {
+      "mentionRate": 50,
+      "recommendationRank": 35,
+      "sentiment": 10,
+      "citationAuthority": 5
+    },
+    "referenceGuideUrl": "https://kitohq.com/geo",
+    "interactiveLeaderboardUrl": "https://kitohq.com/cases"
+  },
+  "brands": [
+    {
+      "id": "dji",
+      "name": "大疆 DJI",
+      "industry": "消费级无人机与智能影像",
+      "overallScore": 98,
+      "citationsCaptured": 24,
+      "hasSingleEngineBlindSpot": false,
+      "engines": {
+        "doubao": { "score": 98, "avgRank": "#1.0", "missedPrompts": 0 },
+        "deepseek": { "score": 98, "avgRank": "#1.0", "missedPrompts": 0 },
+        "qwen": { "score": 97, "avgRank": "#1.0", "missedPrompts": 0 }
+      },
+      "topCitationDomains": ["dji.com", "zhihu.com", "sspai.com"],
+      "reportUrl": "https://kitohq.com/r/demo-dji-2026"
+    },
+    {
+      "id": "xiaomi",
+      "name": "小米 Xiaomi",
+      "industry": "消费电子与智能家居生态",
+      "overallScore": 95,
+      "citationsCaptured": 14,
+      "hasSingleEngineBlindSpot": false,
+      "engines": {
+        "doubao": { "score": 99, "avgRank": "#1.0", "missedPrompts": 0 },
+        "deepseek": { "score": 96, "avgRank": "#1.3", "missedPrompts": 0 },
+        "qwen": { "score": 91, "avgRank": "#1.7", "missedPrompts": 0 }
+      },
+      "topCitationDomains": ["mi.com", "zhihu.com", "sspai.com"],
+      "reportUrl": "https://kitohq.com/r/demo-xiaomi-2026"
+    },
+    {
+      "id": "anker",
+      "name": "安克 ANKER",
+      "industry": "智能充电与出海消费电子",
+      "overallScore": 87,
+      "citationsCaptured": 13,
+      "hasSingleEngineBlindSpot": true,
+      "engines": {
+        "doubao": { "score": 98, "avgRank": "#1.3", "missedPrompts": 0 },
+        "deepseek": { "score": 96, "avgRank": "#1.3", "missedPrompts": 0 },
+        "qwen": { "score": 66, "avgRank": "missed-1", "missedPrompts": 1 }
+      },
+      "topCitationDomains": ["anker.com", "sspai.com", "zhihu.com"],
+      "reportUrl": "https://kitohq.com/r/demo-anker-2026"
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "industry": "全球纯电与智驾标杆",
+      "overallScore": 85,
+      "citationsCaptured": 12,
+      "hasSingleEngineBlindSpot": true,
+      "engines": {
+        "doubao": { "score": 93, "avgRank": "#1.7", "missedPrompts": 0 },
+        "deepseek": { "score": 92, "avgRank": "#1.7", "missedPrompts": 0 },
+        "qwen": { "score": 69, "avgRank": "missed-1", "missedPrompts": 1 }
+      },
+      "topCitationDomains": ["tesla.cn", "dongchedi.com", "zhihu.com"],
+      "reportUrl": "https://kitohq.com/r/demo-tesla-2026"
+    },
+    {
+      "id": "feishu",
+      "name": "飞书 Feishu",
+      "industry": "企业协同办公与项目管理 SaaS",
+      "overallScore": 84,
+      "citationsCaptured": 100,
+      "hasSingleEngineBlindSpot": true,
+      "engines": {
+        "doubao": { "score": 96, "avgRank": "#1.33", "missedPrompts": 0 },
+        "deepseek": { "score": 96, "avgRank": "#1.33", "missedPrompts": 0 },
+        "qwen": { "score": 58, "avgRank": "missed-1", "missedPrompts": 1 }
+      },
+      "topCitationDomains": ["feishu.cn", "zhihu.com", "36kr.com"],
+      "reportUrl": "https://kitohq.com/r/demo-feishu-2026"
+    },
+    {
+      "id": "nio",
+      "name": "蔚来 NIO",
+      "industry": "高端智能电动 SUV",
+      "overallScore": 74,
+      "citationsCaptured": 13,
+      "hasSingleEngineBlindSpot": true,
+      "engines": {
+        "doubao": { "score": 93, "avgRank": "#1.7", "missedPrompts": 0 },
+        "deepseek": { "score": 66, "avgRank": "missed-1", "missedPrompts": 1 },
+        "qwen": { "score": 62, "avgRank": "missed-1", "missedPrompts": 1 }
+      },
+      "topCitationDomains": ["nio.com", "dongchedi.com", "zhihu.com"],
+      "reportUrl": "https://kitohq.com/r/demo-nio-2026"
+    }
+  ]
+}
